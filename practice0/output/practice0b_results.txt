@@ -1,0 +1,38 @@
+Response of the BASIC Part
+Number of students registered: 13
+
+Response of the MEDIUM Part
+List of student names:
+- aarya jayant
+- arionja rakotomalala
+- bahaa
+- britanny
+- damien
+- fatima
+- hélène
+- muhammad awais
+- nadine
+- sahilbhai inayat
+- tina
+- tongyao
+- yirun
+
+Response of the MEDIUM2 Part
+Number of students who mentioned 'Python': 6
+List of student names who mentioned 'Python' in Q1 Coding:
+- aarya jayant
+- arionja rakotomalala
+- hélène
+- muhammad awais
+- tongyao
+- yirun
+
+Response of the ADVANCED Part
+Students who answered all questions (no 'No response'):
+- arionja rakotomalala
+- bahaa
+- britanny
+- damien
+- fatima
+- muhammad awais
+- tongyao

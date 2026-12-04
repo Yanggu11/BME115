@@ -1,0 +1,8 @@
+Top pixel at (300, 150): (124, 124, 124)
+Top 20x20 mean RGB: (123.85, 123.85, 123.85)
+Bottom pixel at (300, 400): (125, 125, 125)
+Bottom 20x20 mean RGB: (124.85, 124.97, 125.685)
+Pixels exactly equal: False
+Maximum pixel channel difference: 1
+Area means exactly equal: False
+The sampled colors are nearly identical grays, but are not exactly equal.

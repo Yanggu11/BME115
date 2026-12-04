@@ -1,0 +1,8 @@
+Area 1: x=300, 50 <= y < 150
+Mean RGB: (126.57, 110.7, 73.45)
+Rounded RGB: (127, 111, 73)
+Color appearance: Brown/tan
+Area 2: x=300, 250 <= y < 300
+Mean RGB: (135.82, 149.42, 189.12)
+Rounded RGB: (136, 149, 189)
+Color appearance: Light bluish gray
